@@ -1,0 +1,5 @@
+output/*.RData
+paper/_full.md
+.Rhistory
+.RData
+.Rproj.user/
